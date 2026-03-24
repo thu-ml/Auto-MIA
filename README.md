@@ -204,4 +204,4 @@ AutoMIA/
 
 ## Citation
 
-If you find this repository useful, please cite the AutoMIA CVPR 2026 paper. A camera-ready BibTeX entry can be added here once you are ready to release it publicly.
+If you find this repository useful, please cite the AutoMIA CVPR 2026 paper. 
