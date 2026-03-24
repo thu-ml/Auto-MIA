@@ -2,6 +2,10 @@
 
 [CVPR 2026] This is the official implementation repository for the paper "Mirror Illusion Art" in CVPR 2026. AutoMIA is a PyTorch3D-based system for designing 3D mirror illusion objects from two target images. Given a pair of supervision images, the code jointly optimizes a binary voxelized shape and view-dependent colors, then converts the learned volume into a printable mesh.
 
+## Authors
+
+Xiaopei Zhu, Zeyuan Li, Jun Zhu, Xiaolin Hu
+
 ## Showcase
 
 <p align="center">
